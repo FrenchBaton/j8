@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <div class="box">
+        <h2>Registration</h2>
+        <form>
+            <div class="form-group">
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email"  required pattern="^[a-zA-Z]([\w.]*[a-zA-Z])?@[a-z]+\.[a-z]+$">
+            </div>
+
+            <div class="form-group">
+                <label for="password">Password:</label>
+                <input type="password" id="passwordInput" name="password" required pattern="^\w{3,16}$">
+            </div>
+
+            <div class="form-group">
+                <label for="repeat">Repeat:</label>
+                <input type="password" id="passwordConfirmInput" name="repeat" required pattern="^\w{3,16}$">
+            </div>
+
+            <button type="submit">Sign Up</button>
+        </form>
+    </div>
+
+    <script src="bd.js"></script>
+    <script src="js.js"></script>
+</body>
+</html>

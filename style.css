@@ -1,0 +1,59 @@
+*{
+    padding: 0px;
+    margin: 0px;
+}
+
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    background-color: #f6ebe0;
+}
+
+h2 {
+  text-align: center;
+}
+
+form{
+  padding: 1em;
+  display: grid;
+  column-gap: 1em;
+  row-gap: 0.1em;
+}
+form :first-child,:last-child{
+  grid-column: span 2;
+}
+form h3{
+  text-align: center;
+}
+
+#hello-world{
+  display: flex;
+  justify-content: space-between;
+}
+
+.box {
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  width: fit-content;
+  margin: 0 auto;
+  height: 100vh;
+}
+
+.form-group{
+  flex-direction: column;
+  display: flex;
+  font-size: small;
+  margin-bottom: 1em;
+  /* grid-template-columns: 1fr 2fr; */
+}
+
+
+input:valid {
+  border: 1px solid gray;
+}
+input:invalid {
+  border: 1px solid red;
+}
+
+
+    
